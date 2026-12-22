@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SOOTHE. 专为皮肤闹脾气时设计的功效护肤品 —— 淡印、舒缓、修护，让每一次 flare-up 都不再难为情。" />
+  <title>SOOTHE. | 专为皮肤闹脾气时设计</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要内容</a>
+
+  <!-- 公告条 -->
+  <div class="announcement" id="announcement">
+    <div class="announcement__track">
+      <span>套装免运费 · 满 ¥299 顺丰包邮</span>
+      <span class="announcement__dot">✳</span>
+      <span>自选 3 件 85 折 / 4 件 8 折</span>
+      <span class="announcement__dot">✳</span>
+      <span>纯素配方 · 零动物实验</span>
+      <span class="announcement__dot">✳</span>
+      <span>套装免运费 · 满 ¥299 顺丰包邮</span>
+      <span class="announcement__dot">✳</span>
+      <span>自选 3 件 85 折 / 4 件 8 折</span>
+      <span class="announcement__dot">✳</span>
+      <span>纯素配方 · 零动物实验</span>
+      <span class="announcement__dot">✳</span>
+    </div>
+  </div>
+
+  <!-- 导航 -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <button class="icon-btn header__menu-btn" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <a href="#top" class="logo" aria-label="SOOTHE 首页">SOOTHE<span>.</span></a>
+
+      <nav class="nav" aria-label="主导航">
+        <a href="#shop">全部产品</a>
+        <a href="#shop" data-filter-link="brighten">淡印提亮</a>
+        <a href="#shop" data-filter-link="soothe">舒缓修护</a>
+        <a href="#bundle">自由组套</a>
+        <a href="#about">关于我们</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchToggle" aria-label="搜索产品">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </button>
+        <button class="icon-btn header__bag-btn" id="bagToggle" aria-label="打开购物袋">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端抽屉菜单 -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="移动端导航">
+        <a href="#shop">全部产品</a>
+        <a href="#shop" data-filter-link="brighten">淡印提亮</a>
+        <a href="#shop" data-filter-link="soothe">舒缓修护</a>
+        <a href="#bundle">自由组套</a>
+        <a href="#about">关于我们</a>
+        <a href="#community">社区</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <span class="eyebrow">SKINCARE FOR FLARE-UPS · 皮肤发作期护理</span>
+          <h1>你的皮肤，<br />可以<span class="italic accent">闹点脾气</span>。</h1>
+          <p class="hero__lead">痘印、泛红、干燥、毛周角化……皮肤不完美的时候，不需要被藏起来。用有科学 backing 的配方，陪它好好度过每一场小情绪。</p>
+          <div class="hero__actions">
+            <a href="#shop" class="btn btn--dark">选购全部 <span aria-hidden="true">↗</span></a>
+            <a href="#bundle" class="btn btn--ghost">自由组套</a>
+          </div>
+          <div class="hero__proof">
+            <span><strong>4.9</strong> / 5 · 12,000+ 真实评价</span>
+            <span class="hero__proof-sep">|</span>
+            <span>皮肤科测试 · 纯素 · 零残忍</span>
+          </div>
+        </div>
+
+        <div class="hero__stage reveal" aria-hidden="true">
+          <div class="hero__blob hero__blob--1"></div>
+          <div class="hero__blob hero__blob--2"></div>
+          <div class="hero__stamp">SOOTHE<br />CLUB<br /><span>EST. 2026</span></div>
+          <!-- 主视觉：Unsplash 真实护肤品摄影 -->
+          <img class="hero__photo" src="images/hero-flatlay.jpg" alt="真实护肤品平铺组合" />
+          <img class="hero__photo-inset" src="images/product-serum.jpg" alt="精华滴管瓶特写" />
+        </div>
+      </div>
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee__inner">
+          <span>淡印不等人 ✳ 敏感肌友好 ✳ 不遮瑕，只解决 ✳ 皮肤发作的加油站 ✳ </span>
+          <span>淡印不等人 ✳ 敏感肌友好 ✳ 不遮瑕，只解决 ✳ 皮肤发作的加油站 ✳ </span>
+          <span>淡印不等人 ✳ 敏感肌友好 ✳ 不遮瑕，只解决 ✳ 皮肤发作的加油站 ✳ </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 组套促销 -->
+    <section class="bundle" id="bundle">
+      <div class="container bundle__inner reveal">
+        <div class="bundle__left">
+          <span class="eyebrow eyebrow--light">BUNDLES SHIP FREE · 套装免运费</span>
+          <h2>自由组套，<br /><em>越买越省</em>。</h2>
+        </div>
+        <div class="bundle__right">
+          <div class="bundle__tiers">
+            <div class="tier"><strong>3 件</strong><span>85 折</span></div>
+            <div class="tier"><strong>4 件+</strong><span>8 折</span></div>
+          </div>
+          <p>把精华、眼膜、修护霜凑在一起，皮肤状态稳稳拿捏。选满件数后折扣自动生效。</p>
+          <button class="btn btn--light" id="startBundleBtn">开始组套 <span aria-hidden="true">→</span></button>
+          <div class="bundle__meter" id="bundleMeter" hidden>
+            <span id="bundleMeterText">已选 0 件</span>
+            <div class="bundle__bar"><i id="bundleBarFill"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 产品网格 -->
+    <section class="shop" id="shop">
+      <div class="container">
+        <div class="shop__head reveal">
+          <div>
+            <span class="eyebrow">SHOP ALL · 全线产品</span>
+            <h2>你本来就<span class="italic accent">很好看</span>。</h2>
+          </div>
+          <a href="#shop" class="shop__all-link" id="resetFilter">查看全部 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="产品分类">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">全部产品</button>
+          <button class="filter" data-filter="brighten" role="tab" aria-selected="false">淡印提亮</button>
+          <button class="filter" data-filter="soothe" role="tab" aria-selected="false">舒缓修护</button>
+          <button class="filter" data-filter="eyelip" role="tab" aria-selected="false">眼唇护理</button>
+          <button class="filter" data-filter="sets" role="tab" aria-selected="false">套装礼盒</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+          <!-- 1. 淡印精华 -->
+          <article class="product-card reveal" data-category="brighten" data-id="faded-serum" data-name="FADED 淡印提亮精华" data-price="198">
+            <div class="product-visual" style="--art-bg:#FBE7DC">
+              <span class="badge badge--hot">热卖 BEST SELLER</span>
+              <img src="images/product-serum.jpg" alt="FADED 淡印提亮精华实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择规格">
+                <button class="size-btn" data-price="118">15ml</button>
+                <button class="size-btn is-selected" data-price="198">30ml</button>
+                <button class="size-btn" data-price="268">50ml</button>
+              </div>
+              <h3>FADED 淡印提亮精华</h3>
+              <p>针对痘印、色沉与肤色不均</p>
+              <div class="product-foot">
+                <span class="price">¥<b>198</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. 眼膜 -->
+          <article class="product-card reveal" data-category="eyelip" data-id="eye-masks" data-name="FADED 熬夜眼膜" data-price="89">
+            <div class="product-visual" style="--art-bg:#DDE9DC">
+              <span class="badge badge--hot">热卖 BEST SELLER</span>
+              <img src="images/product-eye-masks.jpg" alt="FADED 熬夜眼膜实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择规格">
+                <button class="size-btn is-selected" data-price="89">6 对</button>
+                <button class="size-btn" data-price="149">12 对</button>
+              </div>
+              <h3>FADED 熬夜眼膜</h3>
+              <p>15 分钟提亮黑眼圈、给疲惫双眼消肿</p>
+              <div class="product-foot">
+                <span class="price">¥<b>89</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. 燕麦修护霜 -->
+          <article class="product-card reveal" data-category="soothe" data-id="like-butter" data-name="LIKE BUTTER 燕麦修护霜" data-price="168">
+            <div class="product-visual" style="--art-bg:#F4EFE2">
+              <span class="badge badge--new">新品 NEW</span>
+              <img src="images/product-moisturizer.jpg" alt="LIKE BUTTER 燕麦修护霜实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择规格">
+                <button class="size-btn is-selected" data-price="168">50g</button>
+                <button class="size-btn" data-price="98">25g</button>
+              </div>
+              <h3>LIKE BUTTER 燕麦修护霜</h3>
+              <p>1% 胶体燕麦，安抚干燥与敏感泛红</p>
+              <div class="product-foot">
+                <span class="price">¥<b>168</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. 剃后安抚精华（缺货） -->
+          <article class="product-card reveal" data-category="soothe" data-id="high-roller" data-name="HIGH ROLLER 剃后安抚精华" data-price="128" data-soldout="true">
+            <div class="product-visual" style="--art-bg:#F5E9C8">
+              <span class="badge badge--soldout">暂时缺货</span>
+              <img src="images/product-ingrown-tonic.jpg" alt="HIGH ROLLER 剃后安抚精华实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择规格">
+                <button class="size-btn is-selected" data-price="128">100ml</button>
+              </div>
+              <h3>HIGH ROLLER 剃后安抚精华</h3>
+              <p>舒缓剃刀不适、改善毛周角化与倒刺</p>
+              <div class="product-foot">
+                <span class="price">¥<b>128</b></span>
+                <button class="notify-btn" type="button" data-product="HIGH ROLLER 剃后安抚精华">到货提醒我</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. 润唇膏 -->
+          <article class="product-card reveal" data-category="eyelip" data-id="slick-salve" data-name="SLICK SALVE 光泽润唇膏" data-price="68">
+            <div class="product-visual" style="--art-bg:#F8D9CA">
+              <span class="badge badge--hot">热卖 BEST SELLER</span>
+              <img src="images/product-lip-balm.jpg" alt="SLICK SALVE 光泽润唇膏实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择口味">
+                <button class="size-btn is-selected" data-price="68">木瓜</button>
+                <button class="size-btn" data-price="68">无花果</button>
+                <button class="size-btn" data-price="68">原味</button>
+              </div>
+              <h3>SLICK SALVE 光泽润唇膏</h3>
+              <p>修护干裂唇纹，一抹就有水润光泽</p>
+              <div class="product-foot">
+                <span class="price">¥<b>68</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. 焕肤棉片 -->
+          <article class="product-card reveal" data-category="brighten" data-id="peel-pads" data-name="FADED 焕肤棉片" data-price="188">
+            <div class="product-visual" style="--art-bg:#E4EDE3">
+              <span class="badge badge--new">新品 NEW</span>
+              <img src="images/product-peel-pads.jpg" alt="FADED 焕肤棉片实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择规格">
+                <button class="size-btn is-selected" data-price="188">30 片</button>
+                <button class="size-btn" data-price="108">15 片</button>
+              </div>
+              <h3>FADED 焕肤棉片</h3>
+              <p>居家温和视黄醇焕肤，平滑粗糙与痘印</p>
+              <div class="product-foot">
+                <span class="price">¥<b>188</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. 净痘凝胶 -->
+          <article class="product-card reveal" data-category="soothe" data-id="clear-mind" data-name="CLEAR MIND 净痘安抚凝胶" data-price="138">
+            <div class="product-visual" style="--art-bg:#E5ECEB">
+              <span class="badge badge--new">新品 NEW</span>
+              <img src="images/product-spot-gel.jpg" alt="CLEAR MIND 净痘安抚凝胶实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择规格">
+                <button class="size-btn is-selected" data-price="138">20ml</button>
+              </div>
+              <h3>CLEAR MIND 净痘安抚凝胶</h3>
+              <p>2% 水杨酸精准点涂， fast-track 红肿痘</p>
+              <div class="product-foot">
+                <span class="price">¥<b>138</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. 入门套装 -->
+          <article class="product-card reveal" data-category="sets" data-id="starter-kit" data-name="SOOTHE 淡印入门套装" data-price="298">
+            <div class="product-visual" style="--art-bg:#F3D6C4">
+              <span class="badge badge--save">省 ¥58</span>
+              <img src="images/product-starter-kit.jpg" alt="SOOTHE 淡印入门套装实物图" />
+            </div>
+            <div class="product-body">
+              <div class="product-size" role="group" aria-label="选择套装">
+                <button class="size-btn is-selected" data-price="298">基础组</button>
+                <button class="size-btn" data-price="428">豪华组</button>
+              </div>
+              <h3>SOOTHE 淡印入门套装</h3>
+              <p>从洁面到淡印，一次配齐你的急救流程</p>
+              <div class="product-foot">
+                <span class="price">¥<b>298</b></span>
+                <button class="add-btn" type="button">加入购物袋</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <p class="shop__empty" id="shopEmpty" hidden>这里暂时没有产品，换个分类看看？</p>
+      </div>
+    </section>
+
+    <!-- 单品聚焦 -->
+    <section class="spotlight">
+      <div class="container spotlight__grid">
+        <div class="spotlight__art reveal" aria-hidden="true">
+          <div class="spotlight__circle"></div>
+          <img class="spotlight__photo" src="images/product-eye-masks.jpg" alt="FADED 熬夜眼膜实物图" />
+          <span class="spotlight__note">Ω 咖啡因 + 烟酰胺</span>
+        </div>
+        <div class="spotlight__copy reveal">
+          <span class="eyebrow">15-MINUTE RESET · 急救眼周</span>
+          <h2>只要 <em>15 分钟</em>，<br />和黑眼圈<br /><span class="italic accent">短暂告别</span>。</h2>
+          <p>熬夜、盯屏、情绪性失眠……把一对 FADED 眼膜贴上，去回个消息的时间，眼周就亮了一档。咖啡因负责消肿，烟酰胺负责提亮，不服帖算我输。</p>
+          <div class="spotlight__cta">
+            <button class="btn btn--dark" type="button" id="spotlightAdd">加入购物袋 · ¥89</button>
+            <a href="#shop" class="text-link">看看眼唇系列 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 品牌宣言 -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__copy reveal">
+          <span class="eyebrow eyebrow--light">WE'RE SOOTHE.</span>
+          <h2>给「药妆货架」<br />换一种<span class="italic">心情</span>。</h2>
+          <p>我们不想再用「问题肌」去定义谁。长痘、泛红、留印都是皮肤正常工作的痕迹，不是需要被羞耻遮掩的缺点。SOOTHE. 用扎实的活性成分和坦率的表达，让每一次护理都更轻松一点。</p>
+          <ul class="about__list">
+            <li><span aria-hidden="true">01</span> 有科研依据的配方与足量活性成分</li>
+            <li><span aria-hidden="true">02</span> 面向所有肤色、所有肤况的包容设计</li>
+            <li><span aria-hidden="true">03</span> 纯素配方 · 零动物实验 · 可回收包装</li>
+          </ul>
+          <a href="#community" class="btn btn--light">认识我们 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="about__visual reveal" aria-hidden="true">
+          <div class="about__poster">
+            <div class="about__poster-top">
+              <span>SKIN IS NOT A PROBLEM</span>
+              <span>✳</span>
+            </div>
+            <div class="about__poster-mid">GOOD<br /><em>SKIN</em><br />DAYS</div>
+            <div class="about__poster-bottom">
+              <span>SCIENCE-BACKED · VEGAN · FOR EVERY SHADE</span>
+            </div>
+          </div>
+          <div class="about__float-card"><strong>98%</strong><span>试用者表示<br />泛红有所缓解*</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 大标语 -->
+    <section class="statement">
+      <div class="container statement__inner reveal">
+        <p class="statement__kicker">WHY SO SERIOUS?</p>
+        <h2>别那么严肃，<br />让皮肤发作也能<span class="italic accent">有点好玩</span>。</h2>
+      </div>
+    </section>
+
+    <!-- 社区 -->
+    <section class="community" id="community">
+      <div class="container">
+        <div class="community__head reveal">
+          <div>
+            <span class="eyebrow">#SOOTHECLUB · 社区</span>
+            <h2>把护肤，<br /><span class="italic accent">带出浴室</span>。</h2>
+          </div>
+          <div class="community__intro">
+            <p>晒出你的真实皮肤、你的急救时刻、你最离谱的熬夜故事。 tagging <strong>@soothe.club</strong>，和我们一起把「皮肤发作」聊成一件平常事。</p>
+            <a href="#community" class="btn btn--dark" id="communityBtn">加入我们 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="community__grid">
+          <div class="ugc reveal" style="--ugc-bg:#F7B9A4">
+            <span class="ugc__tag">@momo.skin</span>
+            <div class="ugc__art"><img src="images/community-1.jpg" alt="真实护肤分享：淡印打卡" /></div>
+            <p>「终于敢不抹粉底出门买咖啡了。」</p>
+          </div>
+          <div class="ugc reveal" style="--ugc-bg:#D9E5D8">
+            <span class="ugc__tag">@lin.draws</span>
+            <div class="ugc__art"><img src="images/community-2.jpg" alt="真实护肤分享：周末护理" /></div>
+            <p>「15 分钟真的不是营销话术。」</p>
+          </div>
+          <div class="ugc reveal" style="--ugc-bg:#F0C75E">
+            <span class="ugc__tag">@oat.butter</span>
+            <div class="ugc__art"><img src="images/community-3.jpg" alt="真实护肤分享：换季修护" /></div>
+            <p>「干敏皮的秋冬安全垫，第二罐已开。」</p>
+          </div>
+          <div class="ugc reveal" style="--ugc-bg:#C9DAD7">
+            <span class="ugc__tag">@soothe.club</span>
+            <div class="ugc__art"><img src="images/community-4.jpg" alt="真实护肤分享：护肤彩妆平铺" /></div>
+            <p>「真实皮肤，拒绝磨皮。」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__news">
+          <span class="eyebrow eyebrow--light">THE GOOD SKIN LETTER</span>
+          <h2>偶尔来信，<br /><span class="italic">只讲有用的</span>。</h2>
+          <p>成分科普、新品试用与 10% 首单礼。不刷屏，随时可退订。</p>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <label class="sr-only" for="subscribeEmail">邮箱地址</label>
+            <input id="subscribeEmail" type="email" placeholder="你的邮箱地址" required />
+            <button type="submit">订阅 ↗</button>
+          </form>
+          <p class="subscribe__msg" id="subscribeMsg" aria-live="polite"></p>
+        </div>
+        <div class="footer__links">
+          <div>
+            <h3>购物</h3>
+            <a href="#shop">全部产品</a>
+            <a href="#shop" data-filter-link="brighten">淡印提亮</a>
+            <a href="#shop" data-filter-link="soothe">舒缓修护</a>
+            <a href="#bundle">自由组套</a>
+          </div>
+          <div>
+            <h3>帮助</h3>
+            <a href="#shop">配送与退换</a>
+            <a href="#shop">成分说明</a>
+            <a href="#shop">尺码指南</a>
+            <a href="#community">联系我们</a>
+          </div>
+          <div>
+            <h3>关于</h3>
+            <a href="#about">我们的故事</a>
+            <a href="#about">科研与配方</a>
+            <a href="#community">#SOOTHECLUB</a>
+            <a href="#about">可持续承诺</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <a href="#top" class="logo logo--footer">SOOTHE<span>.</span></a>
+        <div class="footer__social">
+          <a href="#community" aria-label="Instagram">IG</a>
+          <a href="#community" aria-label="小红书">RED</a>
+          <a href="#community" aria-label="微博">WB</a>
+        </div>
+        <p>© 2026 SOOTHE. Skin is not a problem. · 演示页面 · 配图来自 <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 搜索面板 -->
+  <div class="overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="搜索产品">
+      <div class="search-panel__head">
+        <span>搜索产品</span>
+        <button class="icon-btn" id="searchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <input type="search" id="searchInput" placeholder="试试「淡印」「眼膜」「燕麦」…" autocomplete="off" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- 购物袋抽屉 -->
+  <div class="overlay overlay--drawer" id="bagOverlay" aria-hidden="true">
+    <aside class="bag-drawer" role="dialog" aria-modal="true" aria-label="购物袋">
+      <div class="bag-drawer__head">
+        <h2>你的购物袋 <span id="bagQty">(0)</span></h2>
+        <button class="icon-btn" id="bagClose" aria-label="关闭购物袋">✕</button>
+      </div>
+      <div class="bag-shipping" id="bagShipping">
+        <span id="shippingText">再选 ¥299 即可免运费</span>
+        <div class="bundle__bar"><i id="shippingFill"></i></div>
+      </div>
+      <div class="bag-drawer__body" id="bagItems"></div>
+      <div class="bag-drawer__foot" id="bagFoot">
+        <div class="bag-row"><span>商品小计</span><span id="bagSubtotal">¥0</span></div>
+        <div class="bag-row bag-row--discount" id="bagDiscountRow" hidden><span>组套优惠</span><span id="bagDiscount">-¥0</span></div>
+        <div class="bag-row bag-row--total"><span>合计</span><span id="bagTotal">¥0</span></div>
+        <button class="btn btn--dark btn--full" id="checkoutBtn" type="button">去结算 <span aria-hidden="true">→</span></button>
+        <p class="bag-note">满 ¥299 或自组套装免运费 · 演示结算流程</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 到货提醒弹窗 -->
+  <div class="overlay" id="notifyOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="到货提醒">
+      <button class="icon-btn modal__close" id="notifyClose" aria-label="关闭">✕</button>
+      <span class="eyebrow">BACK IN STOCK SOON</span>
+      <h3>到货第一时间<br />告诉<em>你</em>。</h3>
+      <p id="notifyProduct"></p>
+      <form id="notifyForm" novalidate>
+        <input type="email" id="notifyEmail" placeholder="输入邮箱地址" required />
+        <button class="btn btn--dark btn--full" type="submit">订阅到货提醒</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
